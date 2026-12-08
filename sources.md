@@ -1,6 +1,6 @@
 # 影视 OK 线路清单
 
-配置内有 128 个点播项、2 个直播源和 4 个解析接口。饭太硬替换 1 项，新增 31 项。
+配置内有 143 个点播项、2 个直播源和 4 个解析接口。饭太硬替换 1 项，新增 31 项。qist 新增 15 项。
 
 ## 点播
 
@@ -134,6 +134,21 @@
 | 🅱哔哔合集┃弹幕 | Bili | csp_BiliGuard | 饭太硬 |
 | 🅱哔哔演唱会┃弹幕 | Biliych | csp_BiliGuard | 饭太硬 |
 | 📚儿童┃启蒙 | dr_兔小贝 | https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js | 饭太硬 |
+| 影视 • 电影天堂 | 电影天堂 | http://caiji.dyttzyapi.com/api.php/provide/vod | qist |
+| 影视 • 天涯 | 天涯采集 | http://tyyszy.com/api.php/provide/vod | qist |
+| 影视 • 量子[直连] | 量子 | https://cj.lziapi.com/api.php/provide/vod/ | qist |
+| 影视 • 非凡[直连] | 非凡 | http://ffzy.tv/api.php/provide/vod/ | qist |
+| 影视 • 尤酷[直连] | U酷资源風 | https://api.ukuapi.com/api.php/provide/vod/ | qist |
+| 影视 • 极速[直连] | 极速资源 | https://jszyapi.com/api.php/provide/vod/ | qist |
+| 影视 • 率率[直连] | 率率 | https://suoniapi.com/api.php/provide/vod/ | qist |
+| 影视 • 暴風[直连] | 暴風 | https://bfzyapi.com/api.php/provide/vod/ | qist |
+| 番社 • 动漫 | 番社动漫 | csp_XBPQ | qist |
+| 赏月 • 动漫 | 赏月动漫 | csp_AnimeTsukimi | qist |
+| 吉里 • 动漫 | 吉里动漫 | csp_AnimeGiri | qist |
+| 花子 • 动漫 | 花子动漫 | csp_AnimeHuazi | qist |
+| 1905 • 影视 | 1905 | csp_Web1905 | qist |
+| 金牌 • 影视 | 金牌影视 | csp_Jpys | qist |
+| 欧乐影院 • 外 | OleLive | https://raw.githubusercontent.com/qist/tvbox/cee931d6f0a62eb0fb8bd0782994c806f760e500/py/OleLive.py | qist |
 
 ## 饭太硬筛选
 
@@ -157,6 +172,28 @@
 | 直播或辅助功能 | 🎮一直播┃直播 |
 | 直播或辅助功能 | 🏐吃瓜┃看球 |
 | 直播或辅助功能 | 请勿信视频中任何广告 |
+
+## qist 源头
+
+上游快照为 [qist/tvbox 的 dianshi.json](https://github.com/qist/tvbox/blob/cee931d6f0a62eb0fb8bd0782994c806f760e500/dianshi.json)，核查日期为 2026-12-09。
+
+| 线路 | 源站或接口 | 核查方式 |
+| --- | --- | --- |
+| 影视 • 电影天堂 | http://caiji.dyttzyapi.com/api.php/provide/vod | 接口返回节目列表及播放条目 |
+| 影视 • 天涯 | http://tyyszy.com/api.php/provide/vod | 接口返回节目列表及播放条目 |
+| 影视 • 量子[直连] | https://cj.lziapi.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
+| 影视 • 非凡[直连] | http://ffzy.tv/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
+| 影视 • 尤酷[直连] | https://api.ukuapi.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
+| 影视 • 极速[直连] | https://jszyapi.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
+| 影视 • 率率[直连] | https://suoniapi.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
+| 影视 • 暴風[直连] | https://bfzyapi.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
+| 番社 • 动漫 | https://dora.xiaoxinbk.com/ ，分类页 https://www.dora-video.cn/ | 影视 OK 返回节目列表 |
+| 赏月 • 动漫 | 由 qist Spider 加载，站点域名单独核实待定 | 影视 OK 返回节目列表 |
+| 吉里 • 动漫 | 由 qist Spider 加载，站点域名单独核实待定 | 影视 OK 返回节目列表 |
+| 花子 • 动漫 | 由 qist Spider 加载，站点域名单独核实待定 | 影视 OK 返回节目列表 |
+| 1905 • 影视 | https://www.1905.com/vod/ | 影视 OK 返回节目列表 |
+| 金牌 • 影视 | https://www.sunnafh.com/ ，备用 https://m.sizhengxt.com/ | 影视 OK 返回节目列表 |
+| 欧乐影院 • 外 | https://olelive.com/ | 影视 OK 返回节目列表 |
 
 ## 直播
 

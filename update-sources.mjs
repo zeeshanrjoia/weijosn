@@ -156,6 +156,27 @@ function mergeVod(base, fan) {
   return { config: { ...base, sites }, fanKeys, duplicates, skipped };
 }
 
+function qistSiteName(name) {
+  const parts = name.normalize('NFKC').split(/[┃│|•]/u).map(part => part.trim());
+  const title = ['影视', '动漫', '官源'].includes(parts[0]) && parts[1] ? parts[1] : parts[0];
+  return siteName(title.replace(/\[.*?\]/gu, ''));
+}
+
+function appendQistVod(sites, candidates) {
+  const names = new Set(sites.map(site => qistSiteName(site.name)));
+  const keys = new Set(sites.map(site => site.key));
+  const added = new Set();
+  for (const site of candidates) {
+    const name = qistSiteName(site.name);
+    if (names.has(name) || keys.has(site.key)) continue;
+    sites.push(site);
+    names.add(name);
+    keys.add(site.key);
+    added.add(site.key);
+  }
+  return added;
+}
+
 function hasCredentials(value) {
   if (!isWebAddress(value)) return false;
   const url = new URL(value);
@@ -194,29 +215,40 @@ function table(columns, rows) {
 try {
   const remote = isWebAddress(source);
   const fanRemote = isWebAddress(fanSource);
-  const [original, fanOriginal] = await Promise.all([
+  const [original, fanOriginal, qistOriginal] = await Promise.all([
     remote ? download(source, 5 * 1024 * 1024) : readFile(source),
     fanRemote ? download(fanSource, 5 * 1024 * 1024, { 'User-Agent': 'okhttp/4.12.0' }) : readFile(fanSource),
+    readFile(new URL('./qist-sources.json', import.meta.url), 'utf8'),
   ]);
   const base = checkedConfig(original.toString('utf8'), baseFields);
   const fan = checkedConfig(decodeFanConfig(fanOriginal), { sites: siteFields });
+  const qist = checkedConfig(qistOriginal, { sites: siteFields });
   const { config, fanKeys, duplicates, skipped } = mergeVod(base, fan);
+  const qistKeys = appendQistVod(config.sites, qist.sites);
   const excluded = new Set(config.parses.filter(entry => hasCredentials(entry.url)));
   const publishable = { ...config, parses: config.parses.filter(entry => !excluded.has(entry)) };
   checkUploadable(publishable);
+  checkUploadable(qist);
 
   const inventory = [
     '# 影视 OK 线路清单',
-    `配置内有 ${config.sites.length} 个点播项、${config.lives.length} 个直播源和 ${config.parses.length} 个解析接口。饭太硬替换 1 项，新增 ${fanKeys.size - 1} 项。`,
+    `配置内有 ${config.sites.length} 个点播项、${config.lives.length} 个直播源和 ${config.parses.length} 个解析接口。饭太硬替换 1 项，新增 ${fanKeys.size - 1} 项。qist 新增 ${qistKeys.size} 项。`,
     '## 点播',
     table(['名称', 'Key', 'API', '来源'], config.sites.map(({ name, key, api }) => [
-      name, key, api, fanKeys.has(key) ? '饭太硬' : '王二小',
+      name, key, api, qistKeys.has(key) ? 'qist' : fanKeys.has(key) ? '饭太硬' : '王二小',
     ])),
     '## 饭太硬筛选',
     table(['处理', '线路'], [
       ...duplicates.map(name => ['保留现有同名线路或配置 Key', name]),
       ...skipped.map(name => ['直播或辅助功能', name]),
     ]),
+    '## qist 源头',
+    `上游快照为 [qist/tvbox 的 dianshi.json](${qist.source})，核查日期为 ${qist.verifiedAt}。`,
+    table(['线路', '源站或接口', '核查方式'], qist.sites.filter(site => qistKeys.has(site.key)).map(site => [
+      site.name,
+      site.type === 1 ? site.api : qist.upstreams[site.key] ?? '由 qist Spider 加载，站点域名单独核实待定',
+      site.type === 1 ? '接口返回节目列表及播放条目' : '影视 OK 返回节目列表',
+    ])),
     '## 直播',
     table(['名称', '播放列表地址'], config.lives.map(({ name, url }) => [name, addressWithoutQuery(url)])),
     '## 解析',
@@ -232,7 +264,7 @@ try {
   await writeFile(new URL('oktv-local.json', localDirectory), json(config));
   await writeFile(new URL('./weijosn.json', import.meta.url), json(publishable));
   await writeFile(new URL('./sources.md', import.meta.url), inventory);
-  console.log(`点播 ${config.sites.length} 项：饭太硬替换 1 项，新增 ${fanKeys.size - 1} 项，跳过 ${duplicates.length} 个重名或同 Key 项和 ${skipped.length} 个直播或辅助项。`);
+  console.log(`点播 ${config.sites.length} 项。饭太硬替换 1 项，新增 ${fanKeys.size - 1} 项，跳过 ${duplicates.length} 个重名或同 Key 项和 ${skipped.length} 个直播或辅助项。qist 新增 ${qistKeys.size} 项。`);
   console.log(`直播源 ${config.lives.length} 个。仓库配置保留 ${publishable.parses.length} 个解析接口。`);
 
   const [spider, fanSpider, ...lives] = await Promise.all([
