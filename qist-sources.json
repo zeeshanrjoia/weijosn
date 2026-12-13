@@ -1,11 +1,14 @@
 {
-  "source": "https://github.com/qist/tvbox/blob/cee931d6f0a62eb0fb8bd0782994c806f760e500/dianshi.json",
-  "verifiedAt": "2026-12-09",
+  "source": "https://github.com/qist/tvbox/blob/0fd9db4657b33e386092044c41c370777242698f/dianshi.json",
+  "verifiedAt": "2026-12-14",
   "upstreams": {
     "1905": "https://www.1905.com/vod/",
     "番社动漫": "https://dora.xiaoxinbk.com/ ，分类页 https://www.dora-video.cn/",
     "金牌影视": "https://www.sunnafh.com/ ，备用 https://m.sizhengxt.com/",
-    "OleLive": "https://olelive.com/"
+    "OleLive": "https://olelive.com/",
+    "赏月动漫": "https://tsukimi.cc/",
+    "吉里动漫": "https://girigirilove.com/",
+    "花子动漫": "https://www.huazidm.com/"
   },
   "sites": [
     {
@@ -240,28 +243,28 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/cee931d6f0a62eb0fb8bd0782994c806f760e500/jar/spider.jar;md5;eed94600331e52c853b7d62f621967c8"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
     },
     {
       "key": "赏月动漫",
       "name": "赏月 • 动漫",
       "type": 3,
       "api": "csp_AnimeTsukimi",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/cee931d6f0a62eb0fb8bd0782994c806f760e500/jar/spider.jar;md5;eed94600331e52c853b7d62f621967c8"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
     },
     {
       "key": "吉里动漫",
       "name": "吉里 • 动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/cee931d6f0a62eb0fb8bd0782994c806f760e500/jar/spider.jar;md5;eed94600331e52c853b7d62f621967c8"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
     },
     {
       "key": "花子动漫",
       "name": "花子 • 动漫",
       "type": 3,
       "api": "csp_AnimeHuazi",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/cee931d6f0a62eb0fb8bd0782994c806f760e500/jar/spider.jar;md5;eed94600331e52c853b7d62f621967c8"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
     },
     {
       "key": "1905",
@@ -271,7 +274,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/cee931d6f0a62eb0fb8bd0782994c806f760e500/jar/spider.jar;md5;eed94600331e52c853b7d62f621967c8"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
     },
     {
       "key": "金牌影视",
@@ -279,13 +282,70 @@
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/cee931d6f0a62eb0fb8bd0782994c806f760e500/jar/spider.jar;md5;eed94600331e52c853b7d62f621967c8"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
     },
     {
       "key": "OleLive",
       "name": "欧乐影院 • 外",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/cee931d6f0a62eb0fb8bd0782994c806f760e500/py/OleLive.py",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/py/OleLive.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "xkyk_4k_pan",
+      "name": "影视 • 星光4K[直连]",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "动漫",
+        "综艺",
+        "纪录片"
+      ]
+    },
+    {
+      "key": "juliang",
+      "name": "影视 • 巨量",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "wujin",
+      "name": "影视 • 无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "zy360",
+      "name": "影视 • 360",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

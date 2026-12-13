@@ -1,13 +1,13 @@
 # 影视 OK 线路清单
 
-配置内有 143 个点播项、2 个直播源和 4 个解析接口。饭太硬替换 1 项，新增 31 项。qist 新增 15 项。
+配置内有 148 个点播项、2 个直播源和 4 个解析接口。饭太硬替换 1 项，新增 31 项。qist 新增 20 项。
 
 ## 点播
 
 | 名称 | Key | API | 来源 |
 | --- | --- | --- | --- |
 | 🐮【免费分享】🐮 | Douban | csp_NewDouBanGuard | 王二小 |
-| 🐮【更新日期:20261208】🐮 | Doubanaaaa | csp_NewDouBanGuard | 王二小 |
+| 🐮【更新日期:20261213】🐮 | Doubanaaaa | csp_NewDouBanGuard | 王二小 |
 | 🐮配置┃中心🐮 | Wexconfig | csp_PanConfigGuard | 王二小 |
 | 🐮我的┃网盘🐮 | MyPan | csp_MyPanGuard | 王二小 |
 | 💓花卷┃4K💓‍ | 花卷 | csp_AiNewHuaJuanGuard | 王二小 |
@@ -103,7 +103,7 @@
 | 🎠卡卡┃综合🎠 | SoKaKa | csp_SoKaKaGuard | 王二小 |
 | 🎠全盘┃综合🎠 | SoAiQuanPanGuard | csp_SoAiQuanPanGuard | 王二小 |
 | 推送 | push_agent | csp_PushGuard | 王二小 |
-| 片单┃ <修复嘟嘟> | 点我切源 | csp_DouDouGuard | 饭太硬 |
+| 片单┃ <修复所有> | 点我切源 | csp_DouDouGuard | 饭太硬 |
 | 🚀荐影┃预告片 | YGP | csp_YGPGuard | 饭太硬 |
 | ♻️爱刷┃短视 | 爱刷 | csp_SsspGuard | 饭太硬 |
 | 💡聚剧┃四盘 | seed | csp_SeedhubGuard | 饭太硬 |
@@ -148,7 +148,12 @@
 | 花子 • 动漫 | 花子动漫 | csp_AnimeHuazi | qist |
 | 1905 • 影视 | 1905 | csp_Web1905 | qist |
 | 金牌 • 影视 | 金牌影视 | csp_Jpys | qist |
-| 欧乐影院 • 外 | OleLive | https://raw.githubusercontent.com/qist/tvbox/cee931d6f0a62eb0fb8bd0782994c806f760e500/py/OleLive.py | qist |
+| 欧乐影院 • 外 | OleLive | https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/py/OleLive.py | qist |
+| 影视 • 星光4K[直连] | xkyk_4k_pan | https://xkykmovie.com/api/maccms | qist |
+| 影视 • 巨量 | juliang | https://api.juliang.live/api/provide/vod/ | qist |
+| 影视 • 无尽 | wujin | https://api.wujinapi.com/api.php/provide/vod/ | qist |
+| 影视 • 360 | zy360 | https://360zy.com/api.php/provide/vod/ | qist |
+| 影视 • 最大 | zuidazy | https://api.zuidapi.com/api.php/provide/vod/ | qist |
 
 ## 饭太硬筛选
 
@@ -175,7 +180,7 @@
 
 ## qist 源头
 
-上游快照为 [qist/tvbox 的 dianshi.json](https://github.com/qist/tvbox/blob/cee931d6f0a62eb0fb8bd0782994c806f760e500/dianshi.json)，核查日期为 2026-12-09。
+上游快照为 [qist/tvbox 的 dianshi.json](https://github.com/qist/tvbox/blob/0fd9db4657b33e386092044c41c370777242698f/dianshi.json)，核查日期为 2026-12-14。
 
 | 线路 | 源站或接口 | 核查方式 |
 | --- | --- | --- |
@@ -188,12 +193,17 @@
 | 影视 • 率率[直连] | https://suoniapi.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
 | 影视 • 暴風[直连] | https://bfzyapi.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
 | 番社 • 动漫 | https://dora.xiaoxinbk.com/ ，分类页 https://www.dora-video.cn/ | 影视 OK 返回节目列表 |
-| 赏月 • 动漫 | 由 qist Spider 加载，站点域名单独核实待定 | 影视 OK 返回节目列表 |
-| 吉里 • 动漫 | 由 qist Spider 加载，站点域名单独核实待定 | 影视 OK 返回节目列表 |
-| 花子 • 动漫 | 由 qist Spider 加载，站点域名单独核实待定 | 影视 OK 返回节目列表 |
+| 赏月 • 动漫 | https://tsukimi.cc/ | 影视 OK 返回节目列表 |
+| 吉里 • 动漫 | https://girigirilove.com/ | 影视 OK 返回节目列表 |
+| 花子 • 动漫 | https://www.huazidm.com/ | 影视 OK 返回节目列表 |
 | 1905 • 影视 | https://www.1905.com/vod/ | 影视 OK 返回节目列表 |
 | 金牌 • 影视 | https://www.sunnafh.com/ ，备用 https://m.sizhengxt.com/ | 影视 OK 返回节目列表 |
 | 欧乐影院 • 外 | https://olelive.com/ | 影视 OK 返回节目列表 |
+| 影视 • 星光4K[直连] | https://xkykmovie.com/api/maccms | 接口返回节目列表及播放条目 |
+| 影视 • 巨量 | https://api.juliang.live/api/provide/vod/ | 接口返回节目列表及播放条目 |
+| 影视 • 无尽 | https://api.wujinapi.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
+| 影视 • 360 | https://360zy.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
+| 影视 • 最大 | https://api.zuidapi.com/api.php/provide/vod/ | 接口返回节目列表及播放条目 |
 
 ## 直播
 
