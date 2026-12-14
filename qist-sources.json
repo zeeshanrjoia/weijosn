@@ -1,6 +1,6 @@
 {
-  "source": "https://github.com/qist/tvbox/blob/0fd9db4657b33e386092044c41c370777242698f/dianshi.json",
-  "verifiedAt": "2026-12-14",
+  "source": "https://github.com/qist/tvbox/blob/59dbffe6521510dfafaf5a9971147cca401956f0/dianshi.json",
+  "verifiedAt": "2026-12-15",
   "upstreams": {
     "1905": "https://www.1905.com/vod/",
     "番社动漫": "https://dora.xiaoxinbk.com/ ，分类页 https://www.dora-video.cn/",
@@ -243,28 +243,28 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/59dbffe6521510dfafaf5a9971147cca401956f0/jar/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
     },
     {
       "key": "赏月动漫",
       "name": "赏月 • 动漫",
       "type": 3,
       "api": "csp_AnimeTsukimi",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/59dbffe6521510dfafaf5a9971147cca401956f0/jar/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
     },
     {
       "key": "吉里动漫",
       "name": "吉里 • 动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/59dbffe6521510dfafaf5a9971147cca401956f0/jar/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
     },
     {
       "key": "花子动漫",
       "name": "花子 • 动漫",
       "type": 3,
       "api": "csp_AnimeHuazi",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/59dbffe6521510dfafaf5a9971147cca401956f0/jar/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
     },
     {
       "key": "1905",
@@ -274,7 +274,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/59dbffe6521510dfafaf5a9971147cca401956f0/jar/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
     },
     {
       "key": "金牌影视",
@@ -282,13 +282,13 @@
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/59dbffe6521510dfafaf5a9971147cca401956f0/jar/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
     },
     {
       "key": "OleLive",
       "name": "欧乐影院 • 外",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/py/OleLive.py",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/59dbffe6521510dfafaf5a9971147cca401956f0/py/OleLive.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

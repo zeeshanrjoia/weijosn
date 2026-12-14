@@ -7,7 +7,7 @@
 | 名称 | Key | API | 来源 |
 | --- | --- | --- | --- |
 | 🐮【免费分享】🐮 | Douban | csp_NewDouBanGuard | 王二小 |
-| 🐮【更新日期:20261213】🐮 | Doubanaaaa | csp_NewDouBanGuard | 王二小 |
+| 🐮【更新日期:20261215】🐮 | Doubanaaaa | csp_NewDouBanGuard | 王二小 |
 | 🐮配置┃中心🐮 | Wexconfig | csp_PanConfigGuard | 王二小 |
 | 🐮我的┃网盘🐮 | MyPan | csp_MyPanGuard | 王二小 |
 | 💓花卷┃4K💓‍ | 花卷 | csp_AiNewHuaJuanGuard | 王二小 |
@@ -148,7 +148,7 @@
 | 花子 • 动漫 | 花子动漫 | csp_AnimeHuazi | qist |
 | 1905 • 影视 | 1905 | csp_Web1905 | qist |
 | 金牌 • 影视 | 金牌影视 | csp_Jpys | qist |
-| 欧乐影院 • 外 | OleLive | https://raw.githubusercontent.com/qist/tvbox/0fd9db4657b33e386092044c41c370777242698f/py/OleLive.py | qist |
+| 欧乐影院 • 外 | OleLive | https://raw.githubusercontent.com/qist/tvbox/59dbffe6521510dfafaf5a9971147cca401956f0/py/OleLive.py | qist |
 | 影视 • 星光4K[直连] | xkyk_4k_pan | https://xkykmovie.com/api/maccms | qist |
 | 影视 • 巨量 | juliang | https://api.juliang.live/api/provide/vod/ | qist |
 | 影视 • 无尽 | wujin | https://api.wujinapi.com/api.php/provide/vod/ | qist |
@@ -180,7 +180,7 @@
 
 ## qist 源头
 
-上游快照为 [qist/tvbox 的 dianshi.json](https://github.com/qist/tvbox/blob/0fd9db4657b33e386092044c41c370777242698f/dianshi.json)，核查日期为 2026-12-14。
+上游快照为 [qist/tvbox 的 dianshi.json](https://github.com/qist/tvbox/blob/59dbffe6521510dfafaf5a9971147cca401956f0/dianshi.json)，核查日期为 2026-12-15。
 
 | 线路 | 源站或接口 | 核查方式 |
 | --- | --- | --- |
